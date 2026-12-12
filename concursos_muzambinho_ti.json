@@ -1,6 +1,6 @@
 {
   "metadados": {
-    "gerado_em": "2026-12-10T01:36:12.187707",
+    "gerado_em": "2026-12-12T04:21:27.215084",
     "cidade_origem": "Muzambinho - MG",
     "coordenadas_origem": [
       -21.3708,
@@ -15,7 +15,7 @@
       "Superior"
     ],
     "area_atuacao": "Tecnologia da Informação / Computação",
-    "total_editais_encontrados": 32,
+    "total_editais_encontrados": 31,
     "total_canais_monitorados": 21,
     "fontes_consultadas": [
       "Sudeste",
@@ -76,7 +76,7 @@
         "Professor do Magistério Superior na área de Ciência da Computação (1 vaga) - São Sebastião do Paraíso",
         "Professor do Magistério Superior na área de Sistemas de Computação (1 vaga) - São Sebastião do Paraíso"
       ],
-      "data_extracao": "2026-12-10T01:36:11.814816"
+      "data_extracao": "2026-12-12T04:21:26.385397"
     },
     {
       "id": "prefeituradeitapiraspabreconcursoparacadastroreservacomsalariosdeate10423-mt",
@@ -108,7 +108,7 @@
       "cargos_ti_identificados": [
         "Técnico de Informática"
       ],
-      "data_extracao": "2026-12-10T01:35:56.633711"
+      "data_extracao": "2026-12-12T04:21:02.070923"
     },
     {
       "id": "prefeituradeengenheirocoelhospabreconcursocom82vagasesalariosdeate7069-sup",
@@ -138,7 +138,7 @@
       "cargos_ti_identificados": [
         "Professor de Informática (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:35:55.211978"
+      "data_extracao": "2026-12-12T04:21:00.082076"
     },
     {
       "id": "ifmgmgabrevagasparaprofessorvisitanteemcomputacaoefisica-sup",
@@ -168,7 +168,7 @@
       "cargos_ti_identificados": [
         "Professor Visitante na área de Computação (2 vagas)"
       ],
-      "data_extracao": "2026-12-10T01:36:08.287979"
+      "data_extracao": "2026-12-12T04:21:20.391981"
     },
     {
       "id": "prefeituradecamposdojordaospabreselecaonaeducacaocomsalariosdeate8172-mt",
@@ -199,7 +199,7 @@
       "cargos_ti_identificados": [
         "Monitor de Oficina de Informática"
       ],
-      "data_extracao": "2026-12-10T01:35:54.069887"
+      "data_extracao": "2026-12-12T04:20:58.332930"
     },
     {
       "id": "prefeituradetaiuvaspabreconcursoeselecaocom30vagasesalariosdeate9906-sup",
@@ -229,7 +229,7 @@
       "cargos_ti_identificados": [
         "Analista de Tecnologia da Informação (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:35:59.674132"
+      "data_extracao": "2026-12-12T04:21:06.517367"
     },
     {
       "id": "fiecdeindaiatubaspabreselecaoparaprofessoresdeensinotecnicoemdiversasareas-sup",
@@ -259,7 +259,7 @@
       "cargos_ti_identificados": [
         "Professor de Ensino Técnico, área de Informática (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:35:30.527145"
+      "data_extracao": "2026-12-12T04:20:46.529385"
     },
     {
       "id": "unitauspabreconcursospublicoscomvagasemtaubateecaraguatatuba-mt",
@@ -290,7 +290,7 @@
       "cargos_ti_identificados": [
         "Programador Pleno - Taubaté"
       ],
-      "data_extracao": "2026-12-10T01:36:04.223977"
+      "data_extracao": "2026-12-12T04:21:13.789337"
     },
     {
       "id": "camaradesertaozinhospabreconcursopublicocomsalariosdeate15664-sup",
@@ -320,7 +320,7 @@
       "cargos_ti_identificados": [
         "Analista Legislativo, área Informática (cadastro reserva)"
       ],
-      "data_extracao": "2026-12-10T01:35:29.545482"
+      "data_extracao": "2026-12-12T04:20:44.037530"
     },
     {
       "id": "ifspspabreprocessoseletivoparaprofessorsubstitutocomsalariosdeate8340-sup",
@@ -335,7 +335,7 @@
       "fonte_calculo_distancia": "OpenRouteService (driving-car)",
       "titulo": "IFSP - SP abre processo seletivo para professor substituto com salários de até R$ 8.340,33",
       "link_pci": "https://www.pciconcursos.com.br/noticias/ifsp-sp-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8340",
-      "link_edital_oficial": "https://concursopublico.ifsp.edu.br/editais/edital-1232026-professor-substituto",
+      "link_edital_oficial": "https://concursopublico.ifsp.edu.br/",
       "banca_organizadora": "Portal de Concursos IFSP",
       "vagas_salario": "80 vagas até R$ 8.340,33 Professor substituto Superior",
       "salario_num": 8340.33,
@@ -358,7 +358,7 @@
         "Professor substituto de Informática (1 vaga) - São Paulo",
         "Professor substituto de Informática (1 vaga) - Sertãozinho"
       ],
-      "data_extracao": "2026-12-10T01:35:32.472168"
+      "data_extracao": "2026-12-12T04:20:48.456140"
     },
     {
       "id": "prefeituradeclaudiomgabreconcursoscom99vagasesalariosdeate20mil-mt",
@@ -389,7 +389,7 @@
       "cargos_ti_identificados": [
         "Técnico em Informática (cadastro reserva)"
       ],
-      "data_extracao": "2026-12-10T01:36:09.557051"
+      "data_extracao": "2026-12-12T04:21:22.527463"
     },
     {
       "id": "unespabretresconcursospublicosparaprofessoressubstitutosemrioclaro-sup",
@@ -422,37 +422,7 @@
         "Edital Nº 237/2026: Professor Substituto na área de Ciência da Computação, subárea de conhecimento: Sistemas de Computação, nas disciplinas de Desenvolvimento de Software para Web e Gerenciamento de Projetos (1 vaga)",
         "Edital Nº 236/2026: Professor Substituto na área de Matemática, subárea de conhecimento: Matemática Aplicada, nas disciplinas de Introdução à Ciência da Computação, Cálculo Numérico e Computação Básica (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:36:03.454769"
-    },
-    {
-      "id": "prefeiturademineirosdotietespabreselecaoparacadastroreservadeprofessores-sup",
-      "orgao": "Prefeitura de Mineiros do Tietê",
-      "cidade": "Mineiros do Tietê",
-      "uf": "SP",
-      "distancia_km": 229.9,
-      "distancia_carro_km": null,
-      "distancia_reta_km": 229.9,
-      "tempo_conducao_min": null,
-      "tempo_conducao_formatado": "Indisponível",
-      "fonte_calculo_distancia": "Geodésico Oficial IBGE (Linha Reta)",
-      "titulo": "Prefeitura de Mineiros do Tietê - SP abre seleção para cadastro reserva de professores",
-      "link_pci": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mineiros-do-tiete-sp-abre-selecao-para-cadastro-reserva-de-professores",
-      "link_edital_oficial": "https://concursos.objetivas.com.br/",
-      "banca_organizadora": "Objetiva Concursos",
-      "vagas_salario": "Vagas até R$ 21,47 por hora-aula Vários Cargos Superior",
-      "salario_num": null,
-      "salario_formatado": "Indisponível",
-      "escolaridade_niveis": [
-        "Superior"
-      ],
-      "areas_atuacao": [
-        "Programação e Sistemas"
-      ],
-      "data_limite_inscricao": "20/12/2026",
-      "cargos_ti_identificados": [
-        "Professor de Educação Básica II (PEB II) em Informática Educacional"
-      ],
-      "data_extracao": "2026-12-10T01:35:57.327557"
+      "data_extracao": "2026-12-12T04:21:12.247145"
     },
     {
       "id": "prefeiturademineirosdotietespabreprocessoseletivoparaprofessoresdenivelsuperior-sup",
@@ -482,7 +452,7 @@
       "cargos_ti_identificados": [
         "Professor de Educação Básica II (PEB II) Informática Educacional"
       ],
-      "data_extracao": "2026-12-10T01:35:57.808883"
+      "data_extracao": "2026-12-12T04:21:03.445376"
     },
     {
       "id": "prefeituradepereirasspabreprocessoseletivoparaprofissionaisdenivelsuperiorcomsalariosdeate4046-sup",
@@ -512,7 +482,7 @@
       "cargos_ti_identificados": [
         "Professor de Informática (1 vaga e cadastro de reserva)"
       ],
-      "data_extracao": "2026-12-10T01:35:58.295427"
+      "data_extracao": "2026-12-12T04:21:04.396380"
     },
     {
       "id": "camaradeosascospabreconcursocomsalariosdeate14060-mt",
@@ -542,7 +512,7 @@
       "cargos_ti_identificados": [
         "Programador de Computador (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:35:25.703917"
+      "data_extracao": "2026-12-12T04:20:37.921337"
     },
     {
       "id": "camaradeosascospabreconcursocomsalariosdeate14060-sup",
@@ -573,7 +543,7 @@
       "cargos_ti_identificados": [
         "Analista de Sistemas e Suporte (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:35:25.704051"
+      "data_extracao": "2026-12-12T04:20:37.921501"
     },
     {
       "id": "iprejundejundiaispabreconcursopublicocomsalariosdeate15123-sup",
@@ -603,7 +573,7 @@
       "cargos_ti_identificados": [
         "Analista de Planejamento, Gestão e Orçamento - Informática (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:35:36.642540"
+      "data_extracao": "2026-12-12T04:20:55.012595"
     },
     {
       "id": "prefeituradeituspabreconcursocom94vagasesalariosdeate18847-mt",
@@ -637,7 +607,7 @@
         "Instrutor Técnico de Formação Profissional, Informática (1 vaga)",
         "Técnico em Informática, Processamento de Dados (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:35:37.354541"
+      "data_extracao": "2026-12-12T04:20:56.001795"
     },
     {
       "id": "prefeituradeituspabreconcursocom94vagasesalariosdeate18847-sup",
@@ -667,7 +637,7 @@
       "cargos_ti_identificados": [
         "Programador de Sistemas (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:35:37.354740"
+      "data_extracao": "2026-12-12T04:20:56.002010"
     },
     {
       "id": "cisituspabreconcursopublicocomsalariosdeate7553-mt",
@@ -698,7 +668,7 @@
       "cargos_ti_identificados": [
         "Técnico em Informática (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:35:30.035208"
+      "data_extracao": "2026-12-12T04:20:45.359843"
     },
     {
       "id": "uspspabreconcursopublicoparaocargodeprofessortitularnaareadesistemasdecomputacao-sup",
@@ -728,7 +698,7 @@
       "cargos_ti_identificados": [
         "Professor Titular no Departamento de Sistemas de Computação, na área de Sistemas de Computação (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:36:05.457609"
+      "data_extracao": "2026-12-12T04:21:15.609727"
     },
     {
       "id": "uspspabreconcursopublicoparaprofessordoutoremsistemasdeinformacao-sup",
@@ -758,7 +728,7 @@
       "cargos_ti_identificados": [
         "Professor Doutor na área de Sistemas de Informação (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:36:05.770992"
+      "data_extracao": "2026-12-12T04:21:16.183313"
     },
     {
       "id": "ufabcspabreconcursopublicoparaprofessores-sup",
@@ -795,7 +765,7 @@
         "Professor assistente em Física da Matéria Condensada, subárea Ciência de Dados aplicada à Estrutura Eletrônica e Propriedades de Átomos, Moléculas e Sólidos (1 vaga)",
         "Professor assistente em Fundamentos da Ciência de Dados (2 vagas)"
       ],
-      "data_extracao": "2026-12-10T01:36:02.408845"
+      "data_extracao": "2026-12-12T04:21:10.026843"
     },
     {
       "id": "spaguasspabreconcursopublicocomsalariosdeate12070-sup",
@@ -826,7 +796,7 @@
         "Monitoramento Hidrológico e Ciência de Dados (18 vagas)",
         "Tecnologia da Informação e Ciência de Dados (3 vagas)"
       ],
-      "data_extracao": "2026-12-10T01:35:25.084267"
+      "data_extracao": "2026-12-12T04:20:36.829771"
     },
     {
       "id": "corenspabreconcursocom76vagasesalariosdeate10692-sup",
@@ -858,7 +828,7 @@
         "Analista Ciências de Dados e IA (cadastro de reserva)",
         "Analista Desenvolvimento de Sistemas (cadastro de reserva)"
       ],
-      "data_extracao": "2026-12-10T01:35:15.317373"
+      "data_extracao": "2026-12-12T04:20:23.285290"
     },
     {
       "id": "cetesbspabreconcursospublicosparadiversoscargos-sup",
@@ -890,7 +860,7 @@
         "Analista de Tecnologia da Informação, Redes e Telecomunicação (1 vaga)",
         "Analista de Tecnologia da Informação, Sistemas (3 vagas)"
       ],
-      "data_extracao": "2026-12-10T01:35:14.938699"
+      "data_extracao": "2026-12-12T04:20:22.328419"
     },
     {
       "id": "ifspabreconcursopublicoparacargostecnicoadministrativos-mt",
@@ -905,7 +875,7 @@
       "fonte_calculo_distancia": "OpenRouteService (driving-car)",
       "titulo": "IFSP abre concurso público para cargos técnico-administrativos",
       "link_pci": "https://www.pciconcursos.com.br/noticias/ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
-      "link_edital_oficial": "https://concursopublico.ifsp.edu.br/editais/edital-2142026-t%C3%A9cnico-administrativos",
+      "link_edital_oficial": "https://concursopublico.ifsp.edu.br/",
       "banca_organizadora": "Portal de Concursos IFSP",
       "vagas_salario": "6 vagas até R$ 5.215,39 Técnico de Laboratório, Analista de Tecnologia da Informação, Engenheiro de Segurança do Trabalho Técnico / Superior",
       "salario_num": 5215.39,
@@ -920,7 +890,7 @@
       "cargos_ti_identificados": [
         "Técnico de Laboratório, área Informática (3 vagas)"
       ],
-      "data_extracao": "2026-12-10T01:35:32.665001"
+      "data_extracao": "2026-12-12T04:20:48.819265"
     },
     {
       "id": "ifspabreconcursopublicoparacargostecnicoadministrativos-sup",
@@ -935,7 +905,7 @@
       "fonte_calculo_distancia": "OpenRouteService (driving-car)",
       "titulo": "IFSP abre concurso público para cargos técnico-administrativos",
       "link_pci": "https://www.pciconcursos.com.br/noticias/ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos",
-      "link_edital_oficial": "https://concursopublico.ifsp.edu.br/editais/edital-2142026-t%C3%A9cnico-administrativos",
+      "link_edital_oficial": "https://concursopublico.ifsp.edu.br/",
       "banca_organizadora": "Portal de Concursos IFSP",
       "vagas_salario": "6 vagas até R$ 5.215,39 Técnico de Laboratório, Analista de Tecnologia da Informação, Engenheiro de Segurança do Trabalho Técnico / Superior",
       "salario_num": 5215.39,
@@ -950,7 +920,7 @@
       "cargos_ti_identificados": [
         "Analista de Tecnologia da Informação, Ciência de Dados (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:35:32.665159"
+      "data_extracao": "2026-12-12T04:20:48.819462"
     },
     {
       "id": "prefeituradejandiraspabrequatroconcursoscom1380vagasesalariosdeate12mil-mt",
@@ -980,7 +950,7 @@
       "cargos_ti_identificados": [
         "Técnico em Tecnologia da Informação (2 vagas)"
       ],
-      "data_extracao": "2026-12-10T01:35:23.432459"
+      "data_extracao": "2026-12-12T04:20:35.857110"
     },
     {
       "id": "prefeituradeguaratinguetaspabreconcursopublicocomsalariosdeate18540-sup",
@@ -1010,7 +980,7 @@
       "cargos_ti_identificados": [
         "Analista de Sistemas (1 vaga)"
       ],
-      "data_extracao": "2026-12-10T01:35:19.502566"
+      "data_extracao": "2026-12-12T04:20:29.774506"
     },
     {
       "id": "fundhasspabreconcursocom20vagasecadastroreservaemdiversasareas-sup",
@@ -1040,7 +1010,7 @@
       "cargos_ti_identificados": [
         "Professor(a), área Informática (3 vagas e cadastro reserva)"
       ],
-      "data_extracao": "2026-12-10T01:35:30.890325"
+      "data_extracao": "2026-12-12T04:20:47.440940"
     }
   ]
 }
