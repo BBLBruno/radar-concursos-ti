@@ -1,6 +1,6 @@
 {
   "metadados": {
-    "gerado_em": "2026-12-25T17:52:14.171996",
+    "gerado_em": "2026-12-28T21:36:13.820201",
     "cidade_origem": "Muzambinho - MG",
     "coordenadas_origem": [
       -21.3708,
@@ -15,7 +15,7 @@
       "Superior"
     ],
     "area_atuacao": "Tecnologia da Informação / Computação",
-    "total_editais_encontrados": 35,
+    "total_editais_encontrados": 38,
     "total_canais_monitorados": 21,
     "fontes_consultadas": [
       "Sudeste",
@@ -76,7 +76,7 @@
         "Professor do Magistério Superior na área de Ciência da Computação (1 vaga) - São Sebastião do Paraíso",
         "Professor do Magistério Superior na área de Sistemas de Computação (1 vaga) - São Sebastião do Paraíso"
       ],
-      "data_extracao": "2026-12-25T17:52:13.009831"
+      "data_extracao": "2026-12-28T21:36:12.947872"
     },
     {
       "id": "prefeituradecampodomeiomgabreconcursopublicocom226vagas-mt",
@@ -108,7 +108,7 @@
       "cargos_ti_identificados": [
         "Técnico de Informática (TI) (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:52:07.743199"
+      "data_extracao": "2026-12-28T21:36:09.467659"
     },
     {
       "id": "prefeituradecampodomeiomgabreconcursopublicocom226vagas-sup",
@@ -138,7 +138,7 @@
       "cargos_ti_identificados": [
         "Professor de Informática (3 vagas)"
       ],
-      "data_extracao": "2026-12-25T17:52:07.743355"
+      "data_extracao": "2026-12-28T21:36:09.467829"
     },
     {
       "id": "prefeituradeitapiraspabreconcursoparacadastroreservacomsalariosdeate10423-mt",
@@ -170,7 +170,7 @@
       "cargos_ti_identificados": [
         "Técnico de Informática"
       ],
-      "data_extracao": "2026-12-25T17:51:45.998158"
+      "data_extracao": "2026-12-28T21:35:55.046258"
     },
     {
       "id": "prefeituradeengenheirocoelhospabreconcursocom82vagasesalariosdeate7069-sup",
@@ -200,7 +200,7 @@
       "cargos_ti_identificados": [
         "Professor de Informática (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:39.878802"
+      "data_extracao": "2026-12-28T21:35:50.268570"
     },
     {
       "id": "ifmgmgabrevagasparaprofessorvisitanteemcomputacaoefisica-sup",
@@ -230,38 +230,38 @@
       "cargos_ti_identificados": [
         "Professor Visitante na área de Computação (2 vagas)"
       ],
-      "data_extracao": "2026-12-25T17:52:06.597611"
+      "data_extracao": "2026-12-28T21:36:08.649466"
     },
     {
-      "id": "prefeituradecamposdojordaospabreselecaonaeducacaocomsalariosdeate8172-mt",
-      "orgao": "Prefeitura de Campos do Jordão",
-      "cidade": "Campos do Jordão",
+      "id": "funcampspabreprocessoseletivoparatecnicoeminformaticaemsantabarbaradoeste-mt",
+      "orgao": "Funcamp - AME Santa Bárbara d'Oeste",
+      "cidade": "Santa Bárbara d'Oeste",
       "uf": "SP",
-      "distancia_km": 179.7,
+      "distancia_km": 179.1,
       "distancia_carro_km": null,
-      "distancia_reta_km": 179.7,
+      "distancia_reta_km": 179.1,
       "tempo_conducao_min": null,
       "tempo_conducao_formatado": "Indisponível",
       "fonte_calculo_distancia": "Geodésico Oficial IBGE (Linha Reta)",
-      "titulo": "Prefeitura de Campos do Jordão - SP abre seleção na Educação com salários de até R$ 8.172,78",
-      "link_pci": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campos-do-jordao-sp-abre-selecao-na-educacao-com-salarios-de-ate-8172",
-      "link_edital_oficial": "https://www.promun.com.br",
-      "banca_organizadora": "www.promun.com.br",
-      "vagas_salario": "Vagas até R$ 8.172,78 Vários Cargos Fundamental / Médio / Técnico / Superior",
-      "salario_num": 8172.78,
-      "salario_formatado": "Até R$ 8.172,78",
+      "titulo": "Funcamp - SP abre processo seletivo para técnico em informática em Santa Bárbara d&#039;Oeste",
+      "link_pci": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processo-seletivo-para-tecnico-em-informatica-em-santa-barbara-doeste",
+      "link_edital_oficial": "Indisponível",
+      "banca_organizadora": "Indisponível",
+      "vagas_salario": "1 vaga até R$ 3.331,45 Técnico em Informática Técnico / Superior Incompleto / Superior",
+      "salario_num": 3331.45,
+      "salario_formatado": "R$ 3.331,45",
       "escolaridade_niveis": [
-        "Médio",
         "Técnico"
       ],
       "areas_atuacao": [
+        "Infraestrutura e Redes",
         "Programação e Sistemas"
       ],
-      "data_limite_inscricao": "25/12/2026",
+      "data_limite_inscricao": "05/01/2027",
       "cargos_ti_identificados": [
-        "Monitor de Oficina de Informática"
+        "Técnico em Informática (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:38.206503"
+      "data_extracao": "2026-12-28T21:35:46.702896"
     },
     {
       "id": "prefeituradetaiuvaspabreconcursoeselecaocom30vagasesalariosdeate9906-sup",
@@ -291,7 +291,7 @@
       "cargos_ti_identificados": [
         "Analista de Tecnologia da Informação (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:52.397624"
+      "data_extracao": "2026-12-28T21:35:58.969149"
     },
     {
       "id": "fiecdeindaiatubaspabreselecaoparaprofessoresdeensinotecnicoemdiversasareas-sup",
@@ -321,7 +321,7 @@
       "cargos_ti_identificados": [
         "Professor de Ensino Técnico, área de Informática (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:31.759422"
+      "data_extracao": "2026-12-28T21:35:46.206654"
     },
     {
       "id": "unitauspprorrogainscricoesdeconcursopublicoemcaraguatatuba-mt",
@@ -351,7 +351,7 @@
       "cargos_ti_identificados": [
         "Técnico de Laboratório de Informática"
       ],
-      "data_extracao": "2026-12-25T17:51:59.853652"
+      "data_extracao": "2026-12-28T21:36:04.201022"
     },
     {
       "id": "camaradesertaozinhospabreconcursopublicocomsalariosdeate15664-sup",
@@ -381,7 +381,7 @@
       "cargos_ti_identificados": [
         "Analista Legislativo, área Informática (cadastro reserva)"
       ],
-      "data_extracao": "2026-12-25T17:51:17.956194"
+      "data_extracao": "2026-12-28T21:35:37.518585"
     },
     {
       "id": "ifspspabreprocessoseletivoparaprofessorsubstitutocomsalariosdeate8340-sup",
@@ -419,7 +419,7 @@
         "Professor substituto de Informática (1 vaga) - São Paulo",
         "Professor substituto de Informática (1 vaga) - Sertãozinho"
       ],
-      "data_extracao": "2026-12-25T17:51:33.745705"
+      "data_extracao": "2026-12-28T21:35:47.945142"
     },
     {
       "id": "prefeituradeclaudiomgabreconcursoscom99vagasesalariosdeate20mil-mt",
@@ -450,7 +450,7 @@
       "cargos_ti_identificados": [
         "Técnico em Informática (cadastro reserva)"
       ],
-      "data_extracao": "2026-12-25T17:52:09.931587"
+      "data_extracao": "2026-12-28T21:36:11.076266"
     },
     {
       "id": "unicampspabreconcursopublicoparaprofessordoutornoinstitutodequimica-sup",
@@ -480,7 +480,7 @@
       "cargos_ti_identificados": [
         "Professor Doutor na área de Métodos Modernos de Computação em Química, disciplina QG110 Química Geral Teórica (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:58.934208"
+      "data_extracao": "2026-12-28T21:36:03.459067"
     },
     {
       "id": "prefeituradeguarulhosspabreconcursocom10vagasparaanalistadetecnologiadainformacao-sup",
@@ -516,7 +516,7 @@
         "Analista de Tecnologia da Informação Segurança de Dados (1 vaga)",
         "Analista de Tecnologia da Informação Administração do Banco de Dados (2 vagas)"
       ],
-      "data_extracao": "2026-12-25T17:51:44.013414"
+      "data_extracao": "2026-12-28T21:35:53.545440"
     },
     {
       "id": "prefeituradeparaisospretificaconcursocom53vagasesalariosdeate139mil-mt",
@@ -548,7 +548,7 @@
       "cargos_ti_identificados": [
         "Técnico em Informática (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:49.063231"
+      "data_extracao": "2026-12-28T21:35:57.215694"
     },
     {
       "id": "prefeituradepereirasspabreprocessoseletivoparaprofissionaisdenivelsuperiorcomsalariosdeate4046-sup",
@@ -578,7 +578,7 @@
       "cargos_ti_identificados": [
         "Professor de Informática (1 vaga e cadastro de reserva)"
       ],
-      "data_extracao": "2026-12-25T17:51:50.463197"
+      "data_extracao": "2026-12-28T21:35:58.115434"
     },
     {
       "id": "camaradeosascospabreconcursocomsalariosdeate14060-mt",
@@ -608,7 +608,7 @@
       "cargos_ti_identificados": [
         "Programador de Computador (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:13.697039"
+      "data_extracao": "2026-12-28T21:35:33.111993"
     },
     {
       "id": "camaradeosascospabreconcursocomsalariosdeate14060-sup",
@@ -639,7 +639,7 @@
       "cargos_ti_identificados": [
         "Analista de Sistemas e Suporte (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:13.697192"
+      "data_extracao": "2026-12-28T21:35:33.112163"
     },
     {
       "id": "prefeituradeituspabreconcursocom94vagasesalariosdeate18847-mt",
@@ -673,7 +673,7 @@
         "Instrutor Técnico de Formação Profissional, Informática (1 vaga)",
         "Técnico em Informática, Processamento de Dados (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:35.445960"
+      "data_extracao": "2026-12-28T21:35:26.563412"
     },
     {
       "id": "prefeituradeituspabreconcursocom94vagasesalariosdeate18847-sup",
@@ -703,10 +703,10 @@
       "cargos_ti_identificados": [
         "Programador de Sistemas (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:35.446168"
+      "data_extracao": "2026-12-28T21:35:26.563670"
     },
     {
-      "id": "uspspabre6concursospublicosparaocargodeprofessortitularemdiversasareas-sup",
+      "id": "uspspreuneseteconcursospublicosparaprofessortitularnaeach-sup",
       "orgao": "EACH - Escola de Artes, Ciências e Humanidades da Universidade de São Paulo",
       "cidade": "São Paulo",
       "uf": "SP",
@@ -716,11 +716,11 @@
       "tempo_conducao_min": 243,
       "tempo_conducao_formatado": "4h 03min",
       "fonte_calculo_distancia": "OpenRouteService (driving-car)",
-      "titulo": "USP - SP abre 6 concursos públicos para o cargo de professor titular em diversas áreas",
-      "link_pci": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-6-concursos-publicos-para-o-cargo-de-professor-titular-em-diversas-areas",
+      "titulo": "USP - SP reúne sete concursos públicos para professor titular na EACH",
+      "link_pci": "https://www.pciconcursos.com.br/noticias/usp-sp-reune-sete-concursos-publicos-para-professor-titular-na-each",
       "link_edital_oficial": "https://uspdigital.usp.br/gr/admissao",
       "banca_organizadora": "USP Digital",
-      "vagas_salario": "6 vagas até R$ 25.261,98 Professor Titular Superior",
+      "vagas_salario": "7 vagas até R$ 25.261,98 Professor Titular Superior",
       "salario_num": 25261.98,
       "salario_formatado": "R$ 25.261,98",
       "escolaridade_niveis": [
@@ -733,7 +733,7 @@
       "cargos_ti_identificados": [
         "Professor Titular na área de Computação (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:30.155739"
+      "data_extracao": "2026-12-28T21:35:45.115296"
     },
     {
       "id": "uspspabreconcursopublicoparaocargodeprofessortitularnaareadesistemasdecomputacao-sup",
@@ -763,7 +763,37 @@
       "cargos_ti_identificados": [
         "Professor Titular no Departamento de Sistemas de Computação, na área de Sistemas de Computação (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:52:00.172901"
+      "data_extracao": "2026-12-28T21:36:04.399032"
+    },
+    {
+      "id": "uspspabreconcursopublicoparaprofessortitularemcienciadacomputacao-sup",
+      "orgao": "USP - Universidade de São Paulo",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "distancia_km": 318.7,
+      "distancia_carro_km": 318.7,
+      "distancia_reta_km": 240.7,
+      "tempo_conducao_min": 243,
+      "tempo_conducao_formatado": "4h 03min",
+      "fonte_calculo_distancia": "OpenRouteService (driving-car)",
+      "titulo": "USP - SP abre concurso público para professor titular em ciência da computação",
+      "link_pci": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-publico-para-professor-titular-em-ciencia-da-computacao",
+      "link_edital_oficial": "https://uspdigital.usp.br/gr/admissao",
+      "banca_organizadora": "USP Digital",
+      "vagas_salario": "1 vaga até R$ 24.309,11 Professor Titular Superior",
+      "salario_num": 24309.11,
+      "salario_formatado": "R$ 24.309,11",
+      "escolaridade_niveis": [
+        "Superior"
+      ],
+      "areas_atuacao": [
+        "Programação e Sistemas"
+      ],
+      "data_limite_inscricao": "15/01/2027",
+      "cargos_ti_identificados": [
+        "Professor Titular em Ciência da Computação (1 vaga)"
+      ],
+      "data_extracao": "2026-12-28T21:36:04.945085"
     },
     {
       "id": "uspspabreconcursopublicoparaprofessordoutoremsistemasdeinformacao-sup",
@@ -793,7 +823,7 @@
       "cargos_ti_identificados": [
         "Professor Doutor na área de Sistemas de Informação (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:52:00.743551"
+      "data_extracao": "2026-12-28T21:36:04.762212"
     },
     {
       "id": "cdhuspabreconcursopublicocom100vagasesalariosdeate16388-mt",
@@ -823,7 +853,7 @@
       "cargos_ti_identificados": [
         "Técnico em Tecnologia da Informação (2 vagas)"
       ],
-      "data_extracao": "2026-12-25T17:51:23.524806"
+      "data_extracao": "2026-12-28T21:35:42.130070"
     },
     {
       "id": "cdhuspabreconcursopublicocom100vagasesalariosdeate16388-sup",
@@ -856,7 +886,7 @@
         "Analista de Segurança da Informação (2 vagas)",
         "Analista de Tecnologia da Informação I (6 vagas)"
       ],
-      "data_extracao": "2026-12-25T17:51:23.525007"
+      "data_extracao": "2026-12-28T21:35:42.130267"
     },
     {
       "id": "ufabcspabreconcursopublicoparaprofessores-sup",
@@ -893,7 +923,7 @@
         "Professor assistente em Física da Matéria Condensada, subárea Ciência de Dados aplicada à Estrutura Eletrônica e Propriedades de Átomos, Moléculas e Sólidos (1 vaga)",
         "Professor assistente em Fundamentos da Ciência de Dados (2 vagas)"
       ],
-      "data_extracao": "2026-12-25T17:51:55.843635"
+      "data_extracao": "2026-12-28T21:36:01.688196"
     },
     {
       "id": "corenspabreconcursocom76vagasesalariosdeate10692-sup",
@@ -925,7 +955,7 @@
         "Analista Ciências de Dados e IA (cadastro de reserva)",
         "Analista Desenvolvimento de Sistemas (cadastro de reserva)"
       ],
-      "data_extracao": "2026-12-25T17:51:06.642386"
+      "data_extracao": "2026-12-28T21:35:25.871366"
     },
     {
       "id": "cetesbspabreconcursospublicosparadiversoscargos-sup",
@@ -957,7 +987,7 @@
         "Analista de Tecnologia da Informação, Redes e Telecomunicação (1 vaga)",
         "Analista de Tecnologia da Informação, Sistemas (3 vagas)"
       ],
-      "data_extracao": "2026-12-25T17:51:24.470092"
+      "data_extracao": "2026-12-28T21:35:42.849283"
     },
     {
       "id": "ifspabreconcursopublicoparacargostecnicoadministrativos-mt",
@@ -987,7 +1017,7 @@
       "cargos_ti_identificados": [
         "Técnico de Laboratório, área Informática (3 vagas)"
       ],
-      "data_extracao": "2026-12-25T17:51:34.124572"
+      "data_extracao": "2026-12-28T21:35:48.194933"
     },
     {
       "id": "ifspabreconcursopublicoparacargostecnicoadministrativos-sup",
@@ -1017,7 +1047,41 @@
       "cargos_ti_identificados": [
         "Analista de Tecnologia da Informação, Ciência de Dados (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:34.124747"
+      "data_extracao": "2026-12-28T21:35:48.195115"
+    },
+    {
+      "id": "adesampaspmantemselecaoparacadastroreservadeestagiariosem26areasdenivelsuperior-sup",
+      "orgao": "ADE Sampa - Agência São Paulo de Desenvolvimento",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "distancia_km": 318.7,
+      "distancia_carro_km": 318.7,
+      "distancia_reta_km": 240.7,
+      "tempo_conducao_min": 243,
+      "tempo_conducao_formatado": "4h 03min",
+      "fonte_calculo_distancia": "OpenRouteService (driving-car)",
+      "titulo": "ADE Sampa - SP mantém seleção para cadastro reserva de estagiários em 26 áreas de nível superior",
+      "link_pci": "https://www.pciconcursos.com.br/noticias/ade-sampa-sp-mantem-selecao-para-cadastro-reserva-de-estagiarios-em-26-areas-de-nivel-superior",
+      "link_edital_oficial": "https://concursos.objetivas.com.br/",
+      "banca_organizadora": "Objetiva Concursos",
+      "vagas_salario": "Cadastro reserva até R$ 1.500,00 Estagiário de nível superior (26 áreas) Superior Incompleto",
+      "salario_num": 1500.0,
+      "salario_formatado": "R$ 1.500,00",
+      "escolaridade_niveis": [
+        "Superior"
+      ],
+      "areas_atuacao": [
+        "Dados e IA",
+        "Programação e Sistemas"
+      ],
+      "data_limite_inscricao": "31/12/2026",
+      "cargos_ti_identificados": [
+        "Estagiário de Análise e Desenvolvimento de Sistemas",
+        "Estagiário de Ciências da Computação",
+        "Estagiário de Ciências de Dados",
+        "Estagiário de Sistemas de Informação"
+      ],
+      "data_extracao": "2026-12-28T21:35:31.858391"
     },
     {
       "id": "comandodo8distritonavalspabreselecaoparaoservicomilitarvoluntariocom9vagasdenivelmediotecnico-mt",
@@ -1048,7 +1112,38 @@
       "cargos_ti_identificados": [
         "Processamento de Dados, em São Paulo (SP) (1 vaga)"
       ],
-      "data_extracao": "2026-12-25T17:51:25.074602"
+      "data_extracao": "2026-12-28T21:35:43.205717"
+    },
+    {
+      "id": "marinhadobrasil8distritonavalprorrogaselecoescom39vagasdeoficiaisrm2emspepr-sup",
+      "orgao": "Comando do 8º Distrito Naval - Marinha do Brasil",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "distancia_km": 318.7,
+      "distancia_carro_km": 318.7,
+      "distancia_reta_km": 240.7,
+      "tempo_conducao_min": 243,
+      "tempo_conducao_formatado": "4h 03min",
+      "fonte_calculo_distancia": "OpenRouteService (driving-car)",
+      "titulo": "Marinha do Brasil - 8º Distrito Naval prorroga seleções com 39 vagas de Oficiais RM2 em SP e PR",
+      "link_pci": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr",
+      "link_edital_oficial": "https://www.marinha.mil.br/com8dn/node/100",
+      "banca_organizadora": "Comando do 8º Distrito Naval",
+      "vagas_salario": "39 vagas Oficiais temporários RM2 Superior",
+      "salario_num": null,
+      "salario_formatado": "Indisponível",
+      "escolaridade_niveis": [
+        "Superior"
+      ],
+      "areas_atuacao": [
+        "Programação e Sistemas"
+      ],
+      "data_limite_inscricao": "Prorrogado até 11/01/2027",
+      "cargos_ti_identificados": [
+        "Informática, São Paulo - SP (1 vaga)",
+        "Engenharia de Sistemas de Computação, São Paulo - SP (1 vaga)"
+      ],
+      "data_extracao": "2026-12-28T21:35:43.879663"
     },
     {
       "id": "prefeituradejandiraspabrequatroconcursoscom1380vagasesalariosdeate12mil-mt",
@@ -1078,7 +1173,7 @@
       "cargos_ti_identificados": [
         "Técnico em Tecnologia da Informação (2 vagas)"
       ],
-      "data_extracao": "2026-12-25T17:51:11.986093"
+      "data_extracao": "2026-12-28T21:35:31.283799"
     },
     {
       "id": "comandodaaeronauticaspprocessoseletivoabre173vagasparasargentosnaeear-mt",
@@ -1109,7 +1204,7 @@
       "cargos_ti_identificados": [
         "Informática (40 vagas)"
       ],
-      "data_extracao": "2026-12-25T17:51:28.076121"
+      "data_extracao": "2026-12-28T21:35:43.693615"
     },
     {
       "id": "fundhasspabreconcursocom20vagasecadastroreservaemdiversasareas-sup",
@@ -1139,7 +1234,7 @@
       "cargos_ti_identificados": [
         "Professor(a), área Informática (3 vagas e cadastro reserva)"
       ],
-      "data_extracao": "2026-12-25T17:51:32.445733"
+      "data_extracao": "2026-12-28T21:35:47.218416"
     }
   ]
 }
